@@ -1,0 +1,5 @@
+{
+  "name": "Antigravity Flow Visualizer",
+  "description": "A high-performance particle animation system inspired by Google Antigravity, featuring interactive mouse-following physics and smooth visual flow.",
+  "requestFramePermissions": []
+}
